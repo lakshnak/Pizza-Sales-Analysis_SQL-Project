@@ -15,7 +15,7 @@ The objective is to extract meaningful business insights using SQL queries.
 
 The project uses four datasets:
 - `orders`
-- `order_details`
+- `orders_details`
 - `pizzas`
 - `pizza_types`
 
@@ -64,7 +64,7 @@ Pizza-Sales-Analysis/
 │
 ├── Database_Tables/
 │   ├── orders_table.png
-│   ├── order_details_table.png
+│   ├── orders_details_table.png
 │   ├── pizzas_table.png
 │   └── pizza_types_table.png
 │
