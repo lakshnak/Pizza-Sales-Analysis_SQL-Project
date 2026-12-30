@@ -69,9 +69,6 @@ Pizza-Sales-Analysis/
 │   └── pizza_types_table.png
 │
 ├── Result_Screenshots/
-│   ├── Basic/
-│   ├── Intermediate/
-│   └── Advanced/
 │
 └── README.md
 ```
