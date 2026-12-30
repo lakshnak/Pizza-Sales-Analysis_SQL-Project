@@ -1,2 +1,2 @@
 # Pizza-Sales-Analysis_SQL-Project
-Pizza-Sales-Analysis_SQL-Project using MySql
+Pizza Sales Analysis using MySQL
